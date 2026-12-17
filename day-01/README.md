@@ -1,10 +1,10 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built:  A Bash script (permissions.sh) that creates two files, secret.txt and shared.txt, assigns different Linux file permissions using the chmod command, and displays their symbolic and numeric permissions.
 
-What it printed: ...
+What it printed: The script displayed -rw------- (600) for secret.txt, -rw-r--r-- (644) for shared.txt, and the message "You are logged in as: KeshiniR-1711".
 
-What I learned: ...
+What I learned:  I learned how Linux file permissions control read, write, and execute access for owners, groups, and others. Permission 600 allows only the owner to read and write, while 644 allows the owner to read and write and others to read. Using chmod 777 is dangerous because it grants everyone full access, allowing unauthorized modifications and execution, which can lead to security vulnerabilities.
 
 ![output](output_day1.png)
 
