@@ -1,10 +1,11 @@
 # Day 2: Networks: IP, ports, services
 
-What I built: ...
+What I built: A Python-based port scanner (port_scan.py) using the socket module to scan nine common network ports on the local machine (127.0.0.1). The script also starts a temporary HTTP web server on port 8000 to demonstrate open port detection.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: The script checks nine common ports on 127.0.0.1 and displays the detected open ports along with their associated service names. Port 8000 is expected to appear as open (http-alt) because the script starts a web server on that port.
+
+What I learned: I learned how IP addresses identify devices, how ports provide access to network services, and how port scanning helps identify open ports. I also understood that unnecessary open ports can increase security risks and that port scanning should only be performed on authorized systems.
 
 ![output](output_day2.png)
 
