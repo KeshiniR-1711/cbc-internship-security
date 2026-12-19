@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: A Python script (headers.py) that analyzes the HTTP response headers of a practice web application using its test client. It checks for five important security headers and identifies missing security protections without requiring a browser or internet connection.
 
-What it printed: ...
+What it printed: The script displays the HTTP response status, available response headers, the number of missing security headers, and their names.
 
-What I learned: ...
+What I learned: I learned how HTTP requests and responses enable communication between clients and web servers. I also understood the importance of security headers such as Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Strict-Transport-Security, and Referrer-Policy in protecting web applications against security threats such as cross-site scripting, clickjacking, and information leakage.
 
 ![output](output_day3.png)
 
