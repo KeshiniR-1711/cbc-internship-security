@@ -1,10 +1,10 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built: A Python script (integrity.py) that monitors file integrity by generating SHA-256 hashes for files in a directory and storing them in a JSON baseline file (baseline.json). It compares the original and current file hashes to detect newly created, modified, and deleted files
 
-What it printed: ...
+What it printed: The expected output shows that a baseline was saved for three files. It identifies backdoor.sh as NEW, config.txt as CHANGED, and old.txt as DELETED.
 
-What I learned: ...
+What I learned:  I learned how SHA-256 hashing helps verify file integrity and detect unauthorized modifications. I also understood how baseline comparison and File Integrity Monitoring (FIM) help identify suspicious activities, detect potential malware, and maintain system security.
 
 ![output](output_day5.png)
 
