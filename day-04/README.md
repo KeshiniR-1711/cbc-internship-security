@@ -1,10 +1,10 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built:  A Python script (passwords.py) that demonstrates secure password hashing and verification using PBKDF2-HMAC-SHA256 with a random 16-byte salt and 200,000 iterations. It also uses hmac.compare_digest() for secure hash comparison.
 
-What it printed: ...
+What it printed: The expected output shows a stored value length of 97 characters, different stored values for identical passwords, True for correct password verification, and False for incorrect password verification. It also displays a truncated plain SHA-256 hash for comparison.
 
-What I learned: ...
+What I learned:  I learned how password hashing, salting, and multiple iterations help protect stored passwords against brute-force and rainbow table attacks. I also understood why passwords should never be stored in plaintext or using plain SHA-256 alone, and how secure hash comparison helps prevent timing attacks.
 
 ![output](output_day4.png)
 
