@@ -1,10 +1,10 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: A Python script using the Flask test client to visit different endpoints of a practice web application and map them to potential OWASP Top 10 (2021) security risks.
 
-What it printed: ...
+What it printed: HTTP status codes, endpoint paths and their corresponding security risk categories, including SQL Injection, XSS, Broken Access Control, Authentication Failures, Security Misconfiguration and a note on Cryptographic Failures.
 
-What I learned: ...
+What I learned: I learned about the OWASP Top 10, HTTP requests and response codes, reflected and stored XSS, authentication, authorization and secure password storage. I also understood how vulnerability mapping helps identify potential security weaknesses that require further testing.
 
 ![output](output_day6.png)
 
