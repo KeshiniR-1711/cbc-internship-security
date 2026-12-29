@@ -1,10 +1,10 @@
 # Day 7: SQL injection and the fix
 
-What I built: ...
+What I built:  A Python script (sqli.py) using SQLite to demonstrate SQL injection vulnerabilities in a login system. I implemented both a vulnerable login function using string formatting and a secure login function using parameterized SQL queries.
 
-What it printed: ...
+What it printed: The vulnerable login function successfully authenticated a legitimate user, Asha, but also allowed an attacker to log in as admin without the correct password. The secure login function returned None for the attack attempt while allowing Asha to log in successfully with valid credentials.
 
-What I learned: ...
+What I learned:  I learned how SQL injection occurs when untrusted user input is directly incorporated into SQL queries, allowing attackers to manipulate database operations and bypass authentication. I also understood how parameterized queries prevent SQL injection by treating user input as data rather than executable SQL code.
 
 ![output](output_day7.png)
 
