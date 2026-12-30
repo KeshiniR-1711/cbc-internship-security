@@ -1,10 +1,10 @@
 # Day 8: XSS and output escaping
 
-What I built: ...
+What I built: A Python script (xss.py) that demonstrates Cross-Site Scripting (XSS) vulnerabilities by inserting malicious JavaScript into an HTML page. I implemented a safer version using Python's html.escape() function to prevent user input from being interpreted as executable HTML or JavaScript.
 
-What it printed: ...
+What it printed: The script displays both unsafe and escaped HTML content. It returns True for the presence of a script tag in the unsafe page and False in the safe page. It also displays a recommended Content-Security-Policy (CSP) header as an additional security measure.
 
-What I learned: ...
+What I learned:  I learned how Cross-Site Scripting (XSS) occurs when untrusted user input is rendered as executable code in a web page. I also understood how output escaping converts special HTML characters into harmless text and how Content-Security-Policy provides an additional layer of protection against malicious script execution.
 
 ![output](output_day8.png)
 
