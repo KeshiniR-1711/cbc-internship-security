@@ -1,10 +1,10 @@
 # Day 9: Log analysis: spot a brute force
 
-What I built: ...
+What I built: A Python script (bruteforce.py) that analyzes authentication logs (auth.log) using regular expressions and the Counter class. It identifies potentially suspicious IP addresses by counting failed and successful login attempts and flags IP addresses with at least five failed attempts and more failures than successful logins.
 
-What it printed: ...
+What it printed: The script displays the total number of log lines, failed login attempts, successful login attempts, and a table of IP addresses with their respective login counts. Suspicious IP addresses are marked with an "ALERT: possible brute force" message.
 
-What I learned: ...
+What I learned: I learned how authentication log analysis helps detect potential brute-force attacks, how regular expressions extract IP addresses from log files, and how threshold-based detection identifies suspicious login patterns. I also understood the importance of security monitoring and log analysis in detecting potential unauthorized access attempts.
 
 ![output](output_day9.png)
 
