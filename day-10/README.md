@@ -1,10 +1,10 @@
 # Day 10: Secrets on GitHub
 
-What I built: ...
+What I built: A Python-based secret scanner (secret_scan.py) that uses regular expressions to scan Python files for exposed sensitive information, such as AWS access keys, private keys, hardcoded passwords, API keys and GitHub tokens.
 
-What it printed: ...
+What it printed: The script displays the type of potential secret detected, its file path, line number and the total number of findings. It also recommends moving secrets into a .env file, adding .env to .gitignore, and rotating exposed keys.
 
-What I learned: ...
+What I learned: I learned how hardcoded credentials in source code can lead to unauthorized access, data breaches and security vulnerabilities. I also understood how regular expressions help detect exposed secrets, how environment variables securely separate credentials from source code, and how tools like Gitleaks help identify sensitive information in Git repositories.
 
 ![output](output_day10.png)
 
